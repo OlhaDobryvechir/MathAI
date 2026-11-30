@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MathAI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: #f4f6fa;
+      color: #1f2937;
+    }
+    header {
+      background: #1e293b;
+      color: #fff;
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      height: 56px;
+    }
+    header h1 { font-size: 20px; margin: 0; }
+    nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 8px; }
+    nav a {
+      color: #cbd5e1;
+      text-decoration: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      display: block;
+    }
+    nav a:hover { background: #334155; color: #fff; }
+    main { padding: 40px 24px; max-width: 900px; margin: 0 auto; }
+    .card {
+      display: block;
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px 24px;
+      box-shadow: 0 1px 3px rgba(0,0,0,.1);
+      text-decoration: none;
+      color: inherit;
+      max-width: 360px;
+    }
+    .card:hover { box-shadow: 0 4px 12px rgba(0,0,0,.15); }
+    .card h2 { margin: 0 0 8px; font-size: 18px; }
+    .card p { margin: 0; color: #64748b; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MathAI</h1>
+    <nav>
+      <ul>
+        <li><a href="/chart/">Chart</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <a class="card" href="/chart/">
+      <h2>Chart</h2>
+      <p>Побудова графіків функцій y = f(x) із налаштуванням меж і кольорів.</p>
+    </a>
+  </main>
+</body>
+</html>

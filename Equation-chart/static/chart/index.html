@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chart — MathAI</title>
+  <link rel="stylesheet" href="chart.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="back" href="/">&larr; Меню</a>
+      <h2>Межі</h2>
+      <form id="bounds-form" class="bounds">
+        <label>x min <input type="number" id="x-min" value="-200" step="any"></label>
+        <label>x max <input type="number" id="x-max" value="200" step="any"></label>
+        <label>y min <input type="number" id="y-min" value="-100" step="any"></label>
+        <label>y max <input type="number" id="y-max" value="100" step="any"></label>
+        <div class="error" id="bounds-error"></div>
+        <button type="submit" class="btn secondary">Застосувати</button>
+      </form>
+
+      <button id="add-btn" class="btn primary">+ Додати функцію</button>
+
+      <h2>Функції</h2>
+      <ul id="func-list" class="func-list"></ul>
+      <p id="empty-hint" class="hint">Функцій ще немає.</p>
+    </aside>
+
+    <main class="plot-area">
+      <canvas id="plot"></canvas>
+      <div id="coords" class="coords"></div>
+    </main>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <form id="func-form" class="modal-box">
+      <h3 id="modal-title">Нова функція</h3>
+      <label>
+        y =
+        <input type="text" id="func-formula" placeholder="3*x^2-2*x+1" autocomplete="off" spellcheck="false">
+      </label>
+      <p class="hint">Вираз JavaScript від <code>x</code>; <code>^</code> — степінь. Доступні функції Math: <code>sin(x)</code>, <code>sqrt(x)</code>, <code>PI</code> тощо.</p>
+      <label class="color-row">
+        Колір
+        <input type="color" id="func-color" value="#e11d48">
+      </label>
+      <div class="error" id="func-error"></div>
+      <div class="modal-actions">
+        <button type="button" id="cancel-btn" class="btn secondary">Скасувати</button>
+        <button type="submit" class="btn primary">Додати</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="chart.js"></script>
+</body>
+</html>
